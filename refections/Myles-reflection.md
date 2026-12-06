@@ -25,5 +25,5 @@
    A PGM and YAML file were generated. The PGM file contains the visual of the grid, while the YAML contains the map's resolution and so forth.
 
 7. **What could your group do to improve map quality**
- 
-  I think our group could have generated a better map by driving the robot slowly around the desks so we had an accurate view of each angle of the obstacles. As well as just generally driving slower, making multiple passes would have increased the map's accuracy. But otherwise, our robot worked with our map without an issue, so is it really required? Probably not.
+
+   I think our group could have generated a better map by driving the robot slowly around the desks so we had an accurate view of each angle of the obstacles. As well as just generally driving slower, making multiple passes would have increased the map's accuracy. But otherwise, our robot worked with our map without an issue, so is it really required? Probably not.
